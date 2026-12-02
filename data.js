@@ -61,7 +61,7 @@ window.COACH = {
       {
         "pillar": "diet",
         "title": "Eat to target",
-        "detail": "Aim ~1800 cal, 150g protein. Log meals in SparkyFitness, a photo works."
+        "detail": "Aim ~1900 cal, 150g protein. Log meals in SparkyFitness, a photo works."
       }
     ]
   },
@@ -69,8 +69,8 @@ window.COACH = {
     "generated_for": "2026-12-02",
     "weight": {
       "baseline_lbs": 225.6,
-      "latest_lbs": 233.7,
-      "ema_lbs": 229.66,
+      "latest_lbs": 232.6,
+      "ema_lbs": 231.58,
       "target_lbs": 180,
       "trend_lbs_per_week": null,
       "trend_window_days": 28,
@@ -84,7 +84,7 @@ window.COACH = {
       "milestones_hit": [],
       "newly_crossed_milestones": [],
       "next_milestone_lbs": 220.0,
-      "readings": 33,
+      "readings": 37,
       "series": [
         {
           "date": "2023-06-06",
@@ -250,18 +250,38 @@ window.COACH = {
           "date": "2026-07-11",
           "lbs": 233.7,
           "ema": 229.66
+        },
+        {
+          "date": "2026-07-13",
+          "lbs": 233.0,
+          "ema": 230.49
+        },
+        {
+          "date": "2026-07-14",
+          "lbs": 231.9,
+          "ema": 230.85
+        },
+        {
+          "date": "2026-07-15",
+          "lbs": 232.4,
+          "ema": 231.23
+        },
+        {
+          "date": "2026-07-18",
+          "lbs": 232.6,
+          "ema": 231.58
         }
       ]
     },
     "diet": {
-      "target_calories": 1800,
+      "target_calories": 1900,
       "protein_target_g": 150,
       "today_calories": 0,
       "today_protein_g": 0,
       "avg_calories_7d": null,
       "avg_protein_7d": null,
       "days_logged_7d": 0,
-      "calorie_adjust_reason": "weight flat/up (+4.9%), trimmed 100 cal"
+      "calorie_adjust_reason": "trend on track (-0.5%), holding"
     },
     "hydration": {
       "today_ml": 0,
@@ -295,11 +315,11 @@ window.COACH = {
     "activity": {
       "active_days_7d": 0,
       "weekly_active_target": 6,
-      "days_since_last_log": 138,
+      "days_since_last_log": 137,
       "days_since_last_workout": 139,
       "days_quiet": 0,
       "first_log_date": "2023-06-06",
-      "last_log_date": "2026-07-17"
+      "last_log_date": "2026-07-18"
     },
     "streaks": {
       "weigh_in": 0,
