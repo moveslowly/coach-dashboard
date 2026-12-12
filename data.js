@@ -1,7 +1,7 @@
 window.COACH = {
-  "generated": "2026-12-11",
+  "generated": "2026-12-12",
   "plan": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "pillars": [
       {
         "pillar": "weigh_in",
@@ -10,42 +10,9 @@ window.COACH = {
       },
       {
         "pillar": "strength",
-        "title": "Strength A (gentle)",
-        "detail": "",
-        "items": [
-          {
-            "movement": "push_up",
-            "name": "Push-ups",
-            "variation": "wall",
-            "sets": 2,
-            "target": 15,
-            "unit": "reps"
-          },
-          {
-            "movement": "squat",
-            "name": "Squats",
-            "variation": "bodyweight",
-            "sets": 2,
-            "target": 20,
-            "unit": "reps"
-          },
-          {
-            "movement": "plank",
-            "name": "Plank",
-            "variation": "knees",
-            "sets": 2,
-            "target": 40,
-            "unit": "seconds"
-          },
-          {
-            "movement": "row",
-            "name": "Doorframe / towel rows",
-            "variation": "doorframe",
-            "sets": 2,
-            "target": 12,
-            "unit": "reps"
-          }
-        ]
+        "title": "Strength rest",
+        "detail": "No strength today. Let the muscles recover.",
+        "items": []
       },
       {
         "pillar": "yoga",
@@ -66,7 +33,7 @@ window.COACH = {
     ]
   },
   "state": {
-    "generated_for": "2026-12-11",
+    "generated_for": "2026-12-12",
     "weight": {
       "baseline_lbs": 225.6,
       "latest_lbs": 232.6,
@@ -309,14 +276,14 @@ window.COACH = {
     },
     "feed": {
       "last_date": "2026-07-13",
-      "stale_days": 151,
+      "stale_days": 152,
       "source": "sparky"
     },
     "activity": {
       "active_days_7d": 0,
       "weekly_active_target": 6,
-      "days_since_last_log": 146,
-      "days_since_last_workout": 148,
+      "days_since_last_log": 147,
+      "days_since_last_workout": 149,
       "days_quiet": 0,
       "first_log_date": "2023-06-06",
       "last_log_date": "2026-07-18"
