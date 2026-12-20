@@ -1,7 +1,7 @@
 window.COACH = {
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "plan": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "pillars": [
       {
         "pillar": "weigh_in",
@@ -33,7 +33,7 @@ window.COACH = {
     ]
   },
   "state": {
-    "generated_for": "2026-12-19",
+    "generated_for": "2026-12-20",
     "weight": {
       "baseline_lbs": 225.6,
       "latest_lbs": 232.6,
@@ -276,14 +276,14 @@ window.COACH = {
     },
     "feed": {
       "last_date": "2026-07-13",
-      "stale_days": 159,
+      "stale_days": 160,
       "source": "sparky"
     },
     "activity": {
       "active_days_7d": 0,
       "weekly_active_target": 6,
-      "days_since_last_log": 154,
-      "days_since_last_workout": 156,
+      "days_since_last_log": 155,
+      "days_since_last_workout": 157,
       "days_quiet": 0,
       "first_log_date": "2023-06-06",
       "last_log_date": "2026-07-18"
